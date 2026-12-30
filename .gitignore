@@ -1,0 +1,30 @@
+# Ignore everything in the home workspace except the ExoLens project files
+/*
+!/README.md
+!/.gitignore
+!/assets/
+!/backend/
+!/frontend/
+
+# Backend ignores
+/backend/.venv/
+/backend/venv/
+/backend/__pycache__/
+/backend/**/__pycache__/
+/backend/*.pyc
+/backend/.env*
+
+# Frontend ignores
+/frontend/node_modules/
+/frontend/.next/
+/frontend/out/
+/frontend/.env*
+/frontend/*.tsbuildinfo
+/frontend/next-env.d.ts
+/frontend/.DS_Store
+
+# Never commit secrets or local logs
+**/*.key
+**/*.pem
+**/.env
+**/.env.*

@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="ExoLens Animated Observatory Banner">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#02060f"/>
+      <stop offset="50%" stop-color="#061226"/>
+      <stop offset="100%" stop-color="#030916"/>
+    </linearGradient>
+    <radialGradient id="nebulaCyan" cx="28%" cy="35%" r="48%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#0891b2" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#02060f" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="nebulaAmber" cx="80%" cy="55%" r="40%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.20"/>
+      <stop offset="55%" stop-color="#b45309" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#02060f" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="starCorona" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fef08a" stop-opacity="0.95"/>
+      <stop offset="40%" stop-color="#f59e0b" stop-opacity="0.55"/>
+      <stop offset="72%" stop-color="#d97706" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="starDisc" cx="38%" cy="36%" r="65%">
+      <stop offset="0%" stop-color="#fefce8"/>
+      <stop offset="55%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#b45309"/>
+    </radialGradient>
+    <linearGradient id="scanBeam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#22d3ee" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="bannerClip">
+      <rect width="1200" height="320" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#bannerClip)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <rect width="1200" height="320" fill="url(#nebulaCyan)"/>
+    <rect width="1200" height="320" fill="url(#nebulaAmber)"/>
+
+    <!-- Subtle radar reticle rings -->
+    <g fill="none" stroke="#22d3ee" stroke-opacity="0.10" stroke-width="1">
+      <circle cx="940" cy="160" r="95"/>
+      <circle cx="940" cy="160" r="145" stroke-dasharray="6 8">
+        <animateTransform attributeName="transform" type="rotate" from="0 940 160" to="360 940 160" dur="38s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="940" cy="160" r="195" stroke-opacity="0.06"/>
+    </g>
+
+    <!-- Sweeping telemetry scan beam -->
+    <rect x="-260" y="0" width="220" height="320" fill="url(#scanBeam)">
+      <animate attributeName="x" from="-260" to="1260" dur="7s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Twinkling starfield -->
+    <g fill="#e2e8f0">
+      <circle cx="62" cy="48" r="1.4"><animate attributeName="opacity" values="0.2;1;0.2" dur="3.1s" repeatCount="indefinite"/></circle>
+      <circle cx="145" cy="96" r="1.0"><animate attributeName="opacity" values="0.8;0.15;0.8" dur="2.4s" repeatCount="indefinite"/></circle>
+      <circle cx="220" cy="36" r="1.6"><animate attributeName="opacity" values="0.3;0.95;0.3" dur="4.2s" repeatCount="indefinite"/></circle>
+      <circle cx="318" cy="245" r="1.3"><animate attributeName="opacity" values="0.9;0.2;0.9" dur="3.5s" repeatCount="indefinite"/></circle>
+      <circle cx="412" cy="64" r="1.1"><animate attributeName="opacity" values="0.25;0.9;0.25" dur="2.9s" repeatCount="indefinite"/></circle>
+      <circle cx="520" cy="272" r="1.5"><animate attributeName="opacity" values="0.7;0.1;0.7" dur="3.8s" repeatCount="indefinite"/></circle>
+      <circle cx="605" cy="44" r="1.2"><animate attributeName="opacity" values="0.2;1;0.2" dur="2.6s" repeatCount="indefinite"/></circle>
+      <circle cx="695" cy="218" r="1.4"><animate attributeName="opacity" values="0.85;0.2;0.85" dur="4.5s" repeatCount="indefinite"/></circle>
+      <circle cx="760" cy="82" r="1.0"><animate attributeName="opacity" values="0.3;0.95;0.3" dur="3.2s" repeatCount="indefinite"/></circle>
+      <circle cx="1095" cy="58" r="1.5"><animate attributeName="opacity" values="0.8;0.2;0.8" dur="2.7s" repeatCount="indefinite"/></circle>
+      <circle cx="1148" cy="236" r="1.2"><animate attributeName="opacity" values="0.2;0.95;0.2" dur="3.9s" repeatCount="indefinite"/></circle>
+      <circle cx="94" cy="264" r="1.3"><animate attributeName="opacity" values="0.75;0.15;0.75" dur="3.3s" repeatCount="indefinite"/></circle>
+    </g>
+    <g fill="#7dd3fc">
+      <circle cx="185" cy="222" r="1.5"><animate attributeName="opacity" values="0.3;1;0.3" dur="2.8s" repeatCount="indefinite"/></circle>
+      <circle cx="485" cy="112" r="1.2"><animate attributeName="opacity" values="0.9;0.2;0.9" dur="3.7s" repeatCount="indefinite"/></circle>
+      <circle cx="835" cy="265" r="1.6"><animate attributeName="opacity" values="0.25;0.9;0.25" dur="3.0s" repeatCount="indefinite"/></circle>
+      <circle cx="1055" cy="272" r="1.3"><animate attributeName="opacity" values="0.8;0.25;0.8" dur="4.1s" repeatCount="indefinite"/></circle>
+    </g>
+
+    <!-- Orbital transit hero graphic on the right -->
+    <g>
+      <ellipse cx="940" cy="160" rx="165" ry="30" fill="none" stroke="#22d3ee" stroke-opacity="0.32" stroke-width="1.4" stroke-dasharray="5 6"/>
+      <!-- Host star corona (dims subtly during transit) -->
+      <circle cx="940" cy="160" r="112" fill="url(#starCorona)">
+        <animate attributeName="opacity" values="0.95;0.95;0.72;0.72;0.95;0.95" keyTimes="0;0.32;0.44;0.56;0.68;1" dur="6s" repeatCount="indefinite"/>
+      </circle>
+      <!-- Host star disc -->
+      <circle cx="940" cy="160" r="56" fill="url(#starDisc)"/>
+      <!-- Transit chord line -->
+      <line x1="775" y1="165" x2="1105" y2="165" stroke="#22d3ee" stroke-opacity="0.22" stroke-width="1"/>
+      <!-- Transiting exoplanet silhouette -->
+      <g>
+        <circle cx="940" cy="165" r="12" fill="#02060f" stroke="#22d3ee" stroke-width="2" filter="url(#glow)"/>
+        <animateTransform attributeName="transform" type="translate" values="-165,0; 165,0; -165,0" keyTimes="0;0.5;1" dur="6s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.7;1;1;1;0.7;0.15;0.7" keyTimes="0;0.15;0.35;0.45;0.5;0.75;1" dur="6s" repeatCount="indefinite"/>
+      </g>
+    </g>
+
+    <!-- Pulsing LIVE badge -->
+    <g transform="translate(72, 68)">
+      <rect width="236" height="28" rx="14" fill="#082f49" fill-opacity="0.7" stroke="#22d3ee" stroke-opacity="0.45" stroke-width="1"/>
+      <circle cx="18" cy="14" r="4" fill="#34d399">
+        <animate attributeName="opacity" values="1;0.3;1" dur="1.6s" repeatCount="indefinite"/>
+      </circle>
+      <text x="32" y="18" fill="#a5f3fc" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1.6">NASA MAST · PYTORCH 1D-CNN</text>
+    </g>
+
+    <!-- Main Hero Title -->
+    <text x="72" y="156" fill="#ffffff" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="78" font-weight="800" letter-spacing="-2">
+      Exo<tspan fill="#22d3ee" filter="url(#glow)">Lens</tspan>
+    </text>
+
+    <!-- Subtitle -->
+    <text x="74" y="198" fill="#cbd5e1" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="20" font-weight="400">
+      Interactive Exoplanet Transit Observatory &amp; Deep Learning Detector
+    </text>
+
+    <!-- Telemetry strip -->
+    <g transform="translate(74, 232)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">
+      <rect x="0" y="0" width="166" height="32" rx="8" fill="#0b1628" stroke="#1e293b"/>
+      <text x="14" y="20" fill="#94a3b8">KEPLER-10B <tspan fill="#34d399" font-weight="700">97.9%</tspan></text>
+
+      <rect x="178" y="0" width="152" height="32" rx="8" fill="#0b1628" stroke="#1e293b"/>
+      <text x="192" y="20" fill="#94a3b8">ROC-AUC <tspan fill="#22d3ee" font-weight="700">0.9999</tspan></text>
+
+      <rect x="342" y="0" width="144" height="32" rx="8" fill="#0b1628" stroke="#1e293b"/>
+      <text x="356" y="20" fill="#94a3b8">SNR <tspan fill="#fbbf24" font-weight="700">41.06 σ</tspan></text>
+
+      <rect x="498" y="0" width="166" height="32" rx="8" fill="#0b1628" stroke="#1e293b"/>
+      <text x="512" y="20" fill="#94a3b8">RADIUS <tspan fill="#38bdf8" font-weight="700">1.50 R⊕</tspan></text>
+    </g>
+
+    <!-- Subtle hairline border -->
+    <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="17.5" fill="none" stroke="#334155" stroke-opacity="0.65" stroke-width="1.5"/>
+  </g>
+</svg>

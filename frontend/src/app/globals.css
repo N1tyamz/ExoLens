@@ -1,0 +1,96 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body {
+  background-color: #02060f;
+  overflow-x: hidden;
+}
+
+@layer components {
+  .obs-panel {
+    @apply rounded-2xl border border-slate-700/45 bg-space-900/75 backdrop-blur-md shadow-panel;
+  }
+
+  .obs-panel-subtle {
+    @apply rounded-xl border border-slate-700/35 bg-space-850/70 backdrop-blur-sm;
+  }
+
+  .telemetry-label {
+    @apply font-mono text-[10px] uppercase tracking-[0.16em] text-slate-400;
+  }
+
+  .telemetry-value {
+    @apply font-mono tabular-nums tracking-tight text-slate-50;
+  }
+}
+
+/* Crisp custom scrollbars for observatory tables and charts */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #030712;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(100, 116, 139, 0.35);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(34, 211, 238, 0.5);
+}
+
+/* Subtle range input styling for orbital phase scrubber */
+input[type="range"].phase-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 4px;
+  background: rgba(51, 65, 85, 0.7);
+  border-radius: 9999px;
+  outline: none;
+}
+
+input[type="range"].phase-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 9999px;
+  background: #22d3ee;
+  border: 2px solid #02060f;
+  box-shadow: 0 0 12px rgba(34, 211, 238, 0.75);
+  cursor: pointer;
+}
+
+input[type="range"].phase-slider::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  border-radius: 9999px;
+  background: #22d3ee;
+  border: 2px solid #02060f;
+  box-shadow: 0 0 12px rgba(34, 211, 238, 0.75);
+  cursor: pointer;
+}
+
+/* Plotly toolbar refinement */
+.js-plotly-plot .plotly .modebar {
+  top: 6px !important;
+  right: 8px !important;
+}
+
+.js-plotly-plot .plotly .modebar-btn path {
+  fill: rgba(148, 163, 184, 0.75) !important;
+}
+
+.js-plotly-plot .plotly .modebar-btn:hover path {
+  fill: #22d3ee !important;
+}
